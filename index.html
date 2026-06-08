@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Image Gallery</h1>
+
+<div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+    <button onclick="filterImages('animals')">Animals</button>
+   <button id="trashBtn" class="trash-btn">
+        🗑️ Trash Bin
+    </button>
+</div>
+
+<div class="gallery">
+
+<!-- Additional Images -->
+
+<div class="image nature">
+    <img src="https://picsum.photos/id/1015/500/300" alt="">
+</div>
+
+<div class="image city">
+    <img src="https://picsum.photos/id/1011/500/300" alt="">
+</div>
+
+<div class="image animals">
+    <img src="https://picsum.photos/id/1025/500/300" alt="">
+</div>
+
+<div class="image nature">
+    <img src="https://picsum.photos/id/1039/500/300" alt="">
+</div>
+
+<div class="image city">
+    <img src="https://picsum.photos/id/1043/500/300" alt="">
+</div>
+
+<div class="image animals">
+    <img src="https://picsum.photos/id/1074/500/300" alt="">
+</div>
+
+<!-- Additional Images -->
+
+<div class="image nature">
+    <img src="https://picsum.photos/id/1056/500/300" alt="">
+</div>
+
+<div class="image nature">
+    <img src="https://picsum.photos/id/1069/500/300" alt="">
+</div>
+
+<div class="image city">
+    <img src="https://picsum.photos/id/1076/500/300" alt="">
+</div>
+
+<div class="image city">
+    <img src="https://picsum.photos/id/1080/500/300" alt="">
+</div>
+
+<div class="image animals">
+    <img src="https://picsum.photos/id/169/500/300" alt="">
+</div>
+
+<div class="image animals">
+    <img src="https://picsum.photos/id/237/500/300" alt="">
+</div>
+
+<div class="image nature">
+    <img src="https://picsum.photos/id/1040/500/300" alt="">
+</div>
+
+<div class="image city">
+    <img src="https://picsum.photos/id/1031/500/300" alt="">
+</div>
+
+<div class="image animals">
+    <img src="https://picsum.photos/id/433/500/300" alt="">
+</div>
+
+<div class="image nature">
+    <img src="https://picsum.photos/id/1049/500/300" alt="">
+</div>
+
+<div class="image city">
+    <img src="https://picsum.photos/id/1012/500/300" alt="">
+</div>
+
+<div class="image animals">
+    <img src="https://picsum.photos/id/593/500/300" alt="">
+</div>
+
+</div>
+<div id="trashSection" style="display:none;">
+
+    <h2>Deleted Images</h2>
+
+    <div id="trash-gallery" class="gallery"></div>
+
+</div>
+
+<!-- Lightbox -->
+
+<div class="lightbox">
+    <span class="close">&times;</span>
+
+    <button class="prev">&#10094;</button>
+
+    <img class="lightbox-img">
+
+    <button class="next">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
